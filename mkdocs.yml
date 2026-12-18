@@ -116,6 +116,10 @@ nav:
     - Architecture: providers/architecture.md
     - Installation: providers/installation.md
     - Configuration: providers/configuration.md
+  - For Service Providers:
+    - Overview: serviceproviders/index.md
+    - Integration Patterns: serviceproviders/patterns.md
+    - Identity, Login and OIDC: serviceproviders/oidc.md
   - Integrations:
     - Serviceuser API: integrations/serviceusers/index.md
   - JupyterHubs within NFDI:

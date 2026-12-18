@@ -4,6 +4,12 @@ The **Serviceuser API** is an API endpoint that lets an *external
 service* programmatically create and manage dedicated **users** and
 their Jupyter servers on Jupyter4NFDI. 
 
+This page is the API reference. If you are still deciding *how* to
+integrate your service, start with the
+[service provider guide](../../serviceproviders/index.md) and the
+[integration patterns](../../serviceproviders/patterns.md) — this API is
+pattern 3 there.
+
 
 ## How it works
 
